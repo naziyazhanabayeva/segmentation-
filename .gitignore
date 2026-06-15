@@ -13,3 +13,29 @@ uv.lock
 dist/
 wandb/
 *.log
+
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Videos / generated files
+*.mp4
+*.pose
+*.eaf
+*.bak
+
+# Generated outputs / datasets
+hand_crops/
+kazakh_hand_crops/
+sign_frames/
+kazakh_sign_frames/
+handshape-classification-dataset/
+segments.json
+cleaned_segments.json
+kazakh_segments.json
+kazakh_cleaned_segments.json

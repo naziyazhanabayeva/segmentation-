@@ -15,6 +15,8 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "pose-format>=0.8.1",
+    "pandas",
+    "matplotlib",
     "numpy",
     "pympi-ling",
     "torch",
