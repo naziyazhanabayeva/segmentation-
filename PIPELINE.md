@@ -93,6 +93,6 @@ hand_crops/left/   hand_crops/right/
 ## Install
 
 ```bash
-pip install git+https://github.com/sign-language-processing/segmentation
+pip install git+https://github.com/naziyazhanabayeva/segmentation-
 pip install opencv-python mediapipe simple-video-utils
 ```
